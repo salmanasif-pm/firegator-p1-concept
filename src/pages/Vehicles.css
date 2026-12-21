@@ -1,0 +1,54 @@
+.vehicles-section { margin-top: 28px; }
+.vehicles-section > .eyebrow { margin-bottom: 10px; }
+.vehicles-link { display: flex; align-items: center; gap: 12px; margin-top: 10px; background: var(--page); border: 1px solid var(--line-2); border-radius: 8px; padding: 8px 8px 8px 16px; }
+.vehicles-link input { flex: 1; min-width: 0; border: 0; background: transparent; min-height: 44px; text-overflow: ellipsis; }
+.vehicles-said { min-height: 21px; margin-top: 4px; }
+
+.vehicles-band { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; background: var(--red); color: #fff; border-radius: 10px; padding: 12px 14px 12px 20px; margin-bottom: 12px; font-size: 18px; }
+.vehicles-band .pill { background: #fff; }
+.vehicles-band .btn { display: inline-flex; align-items: center; color: var(--red-dark); text-decoration: none; font-size: 16px; }
+.vehicles-band :focus-visible { outline-color: #fff; }
+
+.vehicles-tools { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+.vehicles-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.vehicles-filters button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line-2); border-radius: 22px; background: #fff; font-weight: 500; }
+.vehicles-filters button span { font-weight: 600; color: var(--ink-2); }
+.vehicles-filters button[aria-pressed='true'] { background: var(--dark); border-color: var(--dark); color: #fff; }
+.vehicles-filters button[aria-pressed='true'] span { color: #fff; }
+.vehicles-page a.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+
+.vehicles-wrap { background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.vehicles-table { width: 100%; border-collapse: collapse; text-align: left; }
+.vehicles-table th { background: var(--page); font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); padding: 14px; text-align: left; }
+.vehicles-table td { border-top: 1px solid var(--line); padding: 12px 14px; vertical-align: middle; }
+.vehicles-table tr.alarm td { background: var(--red-soft); }
+.vehicles-name a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 600; white-space: nowrap; }
+.vehicles-new { display: block; width: max-content; font-size: 13px; font-weight: 600; color: var(--blue); background: var(--blue-soft); border-radius: 4px; padding: 0 8px; }
+.vehicles-why { display: block; max-width: 250px; margin-top: 4px; font-size: 13.5px; line-height: 1.35; color: var(--ink-2); }
+.vehicles-go { text-align: right; }
+.vehicles-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.vehicles-none { padding: 24px; color: var(--ink-2); }
+.vehicles-none .link { min-height: 44px; }
+.vehicles-foot { margin-top: 12px; }
+.vehicles-empty { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; padding: 56px 22px; }
+.vehicles-empty .btn { margin-top: 8px; }
+
+@media (max-width: 940px) {
+  .vehicles-wrap { background: none; border: 0; border-radius: 0; }
+  .vehicles-table, .vehicles-table tbody, .vehicles-table tr, .vehicles-table td { display: block; }
+  .vehicles-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .vehicles-table tr { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 8px 16px 16px; margin-bottom: 12px; }
+  .vehicles-table tr.alarm { background: var(--red-soft); border-color: var(--red); }
+  .vehicles-table td, .vehicles-table tr.alarm td { border: 0; background: none; padding: 5px 0; }
+  .vehicles-table td[data-label] { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; align-items: baseline; }
+  .vehicles-table td[data-label]::before { content: attr(data-label); font-size: 14px; color: var(--ink-2); grid-row: span 2; }
+  .vehicles-table td[data-label] > * { justify-self: start; }
+  .vehicles-why { max-width: none; }
+  .vehicles-name { display: flex !important; align-items: center; justify-content: space-between; gap: 10px; }
+  .vehicles-name a { font-size: 18px; }
+  .vehicles-page .vehicles-go .btn { width: 100%; margin-top: 8px; }
+  .vehicles-wrap .vehicles-none { background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+}
+@media (max-width: 720px) {
+  .vehicles-tools > .btn { width: 100%; }
+}

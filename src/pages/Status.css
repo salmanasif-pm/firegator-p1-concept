@@ -1,0 +1,43 @@
+/* Status */
+.status-head { background: var(--red); color: #fff; padding: 20px 30px 16px; }
+.status-head.status-calm { background: var(--dark); }
+.status-head h1 { font: 400 25px/1.2 var(--display); text-transform: uppercase; letter-spacing: .03em; }
+.status-head > p { font-size: 15px; }
+.status-banner { text-align: center; margin-top: 20px; min-height: 34px; }
+.status-state { font: 400 22px/1.4 var(--display); text-transform: uppercase; letter-spacing: .1em; }
+.status-band { display: flex; flex-wrap: wrap; row-gap: 2px; background: var(--band); border-bottom: 1px solid var(--line-2); padding: 9px 30px; font-size: 15px; color: var(--ink-2); }
+.status-band span + span::before { content: '|'; margin: 0 10px; color: var(--line-2); }
+.status-main { padding: 30px 30px 72px; }
+.status-main > section + section { margin-top: 32px; }
+.status-main .eyebrow { margin-bottom: 14px; letter-spacing: .12em; }
+.status-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 21px; }
+.status-card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 20px 20px 10px; }
+.status-card.status-alarmed { background: var(--red-soft); border-color: var(--red); }
+.status-bar { background: var(--red); color: #fff; text-align: center; text-transform: uppercase; font-weight: 600; font-size: 14px; border-radius: 4px; padding: 5px; margin-bottom: 6px; }
+.status-name { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 4px; }
+.status-name h3 { font: 400 19px/1.4 var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--red); overflow-wrap: anywhere; }
+.status-alarmed .status-name .pill { background: #fff; }
+.status-ack { font-weight: 600; font-size: 15px; padding: 2px 0; }
+.status-off { font-size: 15px; font-weight: 500; }
+.status-card dl > div { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 42px; border-bottom: 1px solid var(--line); }
+.status-card dt { color: var(--ink-2); }
+.status-card dd { font-weight: 600; text-align: right; }
+.status-card dd a { color: var(--rust); display: inline-block; line-height: 42px; }
+.status-good { color: var(--green); }
+.status-bad { color: var(--red); }
+.status-unsure { color: var(--amber-ink); }
+.status-now { display: flex; gap: 4px 16px; flex-wrap: wrap; padding: 4px 0 8px; border-bottom: 1px solid var(--line); }
+.status-now strong { color: var(--red); }
+.status-quiet { padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.status-history { background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+.status-history li { display: grid; grid-template-columns: 1fr auto; gap: 0 16px; padding: 12px 20px; }
+.status-history li + li { border-top: 1px solid var(--line); }
+.status-history strong { color: var(--red); }
+.status-history span { font-size: 15px; }
+.status-history p { grid-column: 1 / -1; }
+@media (max-width: 1000px) { .status-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 680px) {
+  .status-grid { grid-template-columns: minmax(0, 1fr); }
+  .status-head, .status-band { padding-left: 22px; padding-right: 22px; }
+  .status-main { padding: 24px 22px 56px; }
+}

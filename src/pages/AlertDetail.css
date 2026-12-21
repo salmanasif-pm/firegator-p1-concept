@@ -1,0 +1,89 @@
+/* AlertDetail */
+.alertdetail-missing { margin-top: 14px; }
+.alertdetail-sub { margin-top: 8px; font-weight: 500; }
+.alertdetail-status { margin: 20px 0; display: flex; gap: 18px 32px; align-items: center; flex-wrap: wrap; border-left-width: 6px; }
+.alertdetail-is-waiting { border-color: var(--amber); background: var(--amber-soft); }
+.alertdetail-is-escalated { border-color: var(--red); background: var(--red-soft); }
+.alertdetail-is-acknowledged { border-color: var(--green); background: var(--green-soft); }
+.alertdetail-is-closed { border-left-color: var(--ink-2); }
+.alertdetail-state { flex: 1 1 360px; }
+.alertdetail-head { font-size: 22px; font-weight: 600; line-height: 1.3; }
+.alertdetail-count { margin-top: 4px; }
+.alertdetail-count strong { font: 400 34px/1.2 var(--display); margin-left: 6px; vertical-align: -4px; }
+.alertdetail-bar { height: 5px; margin-top: 12px; max-width: 520px; background: #fff; border-radius: 3px; overflow: hidden; }
+.alertdetail-bar i { display: block; height: 100%; background: var(--amber); transition: width 1s linear; }
+.alertdetail-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.alertdetail-actions .select { width: auto; }
+.alertdetail-close { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; flex: 1 1 420px; }
+.alertdetail-close .field { flex: 1 1 260px; }
+.alertdetail-close .field.bad { align-self: flex-start; }
+
+.alertdetail-cols { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; align-items: start; }
+.alertdetail-main .eyebrow { margin-bottom: 14px; }
+.alertdetail-line li { display: flex; gap: 14px; justify-content: space-between; position: relative; padding: 0 0 18px 28px; animation: alertdetail-in .8s ease-out; }
+.alertdetail-line li::before { content: ''; position: absolute; left: 0; top: 4px; width: 13px; height: 13px; border-radius: 50%; background: var(--line-2); z-index: 1; }
+.alertdetail-line li::after { content: ''; position: absolute; left: 6px; top: 8px; bottom: -6px; width: 2px; background: var(--line); }
+.alertdetail-line li:last-child { padding-bottom: 0; }
+.alertdetail-line li:last-child::after { display: none; }
+.alertdetail-line li.alertdetail-alarm::before, .alertdetail-line li.alertdetail-escalated::before { background: var(--red); }
+.alertdetail-line li.alertdetail-problem::before { background: var(--amber); }
+.alertdetail-line li.alertdetail-delivered::before { background: var(--blue); }
+.alertdetail-line li.alertdetail-ack::before { background: var(--green); }
+.alertdetail-line li.alertdetail-closed::before { background: var(--dark); }
+.alertdetail-kind { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.alertdetail-title { font-weight: 600; line-height: 1.35; }
+.alertdetail-at { color: var(--ink-2); font-size: 14px; white-space: nowrap; }
+@keyframes alertdetail-in { from { opacity: 0; transform: translateY(-4px); } }
+
+.alertdetail-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.alertdetail-table th, .alertdetail-table td { text-align: left; padding: 10px 10px 10px 0; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.alertdetail-table thead th { font-size: 13px; color: var(--ink-2); font-weight: 600; }
+.alertdetail-table tbody th { font-weight: 600; }
+.alertdetail-table tbody th span { display: block; font-weight: 400; }
+.alertdetail-s-Delivered { background: var(--blue-soft); color: var(--blue); }
+.alertdetail-s-Retrying { background: var(--amber-soft); color: var(--amber-ink); }
+.alertdetail-s-Not-sent { background: var(--red-soft); color: var(--red-dark); }
+.alertdetail-yes { color: var(--green); }
+.alertdetail-caption { margin-top: 12px; }
+
+.alertdetail-side { position: sticky; top: 64px; width: 340px; max-width: 100%; justify-self: center; }
+.alertdetail-whose { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-weight: 600; font-size: 15px; white-space: nowrap; }
+.alertdetail-under { margin-top: 10px; text-align: center; }
+.alertdetail-side .phone-screen { height: 590px; }
+.alertdetail-contact { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 13px; font-weight: 600; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.alertdetail-contact span { width: 46px; height: 46px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font: 400 16px var(--display); }
+.alertdetail-thread { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; animation: alertdetail-in .8s ease-out; }
+.alertdetail-stamp { align-self: center; font-size: 12px; color: var(--ink-2); margin-top: 12px; }
+.alertdetail-bubble { background: var(--band); border-radius: 18px; border-bottom-left-radius: 5px; padding: 11px 14px; font-size: 15px; max-width: 94%; overflow-wrap: anywhere; }
+.alertdetail-bubble p + p { margin-top: 8px; }
+.alertdetail-bubble span { color: var(--blue); text-decoration: underline; }
+.alertdetail-tap { border: 0; min-height: 44px; color: var(--blue); font-weight: 600; text-decoration: underline; }
+.alertdetail-none { text-align: center; margin-top: 40px; }
+.alertdetail-web > * + * { margin-top: 18px; }
+.alertdetail-back { min-height: 44px; }
+.alertdetail-webtitle { font: 400 22px/1.3 var(--display); }
+.alertdetail-have { min-height: 60px; font-size: 18px; }
+
+@media (max-width: 900px) {
+  .alertdetail-cols { grid-template-columns: minmax(0, 1fr); }
+  .alertdetail-side { position: static; }
+}
+@media (max-width: 720px) {
+  .alertdetail-head { font-size: 19px; }
+  .card.alertdetail-status, .alertdetail-main .card { padding: 16px; }
+  .alertdetail-close .btn { width: 100%; }
+  .alertdetail-table, .alertdetail-table tbody, .alertdetail-table tr, .alertdetail-table tbody th, .alertdetail-table td { display: block; }
+  .alertdetail-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .alertdetail-table tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .alertdetail-table tbody th, .alertdetail-table td { border: 0; padding: 3px 0; }
+  .alertdetail-table td { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .alertdetail-table td::before { content: attr(data-label); color: var(--ink-2); font-size: 14px; }
+}
+/* Wide screens: tighten the top so the text message and its Acknowledge button show without scrolling. */
+@media (min-width: 901px) {
+  main.page.alertdetail { padding-top: 20px; }
+  .card.alertdetail-status { margin: 14px 0; padding-top: 14px; padding-bottom: 14px; }
+  .alertdetail-contact { padding-bottom: 8px; }
+  .alertdetail-contact span { width: 40px; height: 40px; }
+  .alertdetail-side .alertdetail-stamp { margin-top: 2px; }
+}
